@@ -7,7 +7,7 @@
   "main": "/src/index.js",
   "homepage": "https://terraform-ibm-modules.github.io/landing-zone-config-tool/",
   "engines": {
-    "node": "26.14.0"
+    "node": "26.15.0"
   },
   "scripts": {
     "build": "vite build",
@@ -34,19 +34,19 @@
     "react-is": "19.3.1",
     "react-router-dom": "7.18.7",
     "regex-but-with-words": "1.5.5",
-    "sass": "1.108.2"
+    "sass": "1.109.0"
   },
   "devDependencies": {
     "@vitejs/plugin-react": "6.3.1",
     "prettier": "3.10.2",
-    "vite": "8.4.1"
+    "vite": "8.4.2"
   },
   "overrides": {
     "express": "5.3.0",
     "nth-check": "3.0.1",
     "picomatch": "4.0.7",
-    "postcss": "8.5.34",
-    "webpack-dev-middleware": "8.6.3"
+    "postcss": "8.5.35",
+    "webpack-dev-middleware": "8.8.0"
   },
   "browserslist": [
     ">0.2%",
